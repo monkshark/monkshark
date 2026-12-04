@@ -40,9 +40,9 @@
 ## 📝 Latest Posts
 
 <!-- BLOG-POST-LIST:START -->
-- [#4 - 피치가 망한 날](https://monkshark.github.io/p/dodam-final-pitch/) <sub>2026-07-20</sub>
-- [#3 - 모른다고 말할 수 있게 만들기](https://monkshark.github.io/p/dodam-say-i-dont-know/) <sub>2026-07-20</sub>
-- [#2 - 장바구니에 담기 전에 쓰이려면](https://monkshark.github.io/p/dodam-floating-scan/) <sub>2026-07-20</sub><!-- BLOG-POST-LIST:END -->
+- [#3 - 폰 MAC이라더니 그것도 임의 주소였다](https://monkshark.github.io/p/koriyoscan-phone-mac-experiment/) <sub>2026-12-02</sub>
+- [#2 - 공유기가 여러 대면 오탐 아닌가요](https://monkshark.github.io/p/koriyoscan-review-false-positive/) <sub>2026-11-27</sub>
+- [#1 - 이름만 바꾼 핫스팟은 끝까지 조용했다](https://monkshark.github.io/p/koriyoscan-copied-wifi-name/) <sub>2026-11-23</sub><!-- BLOG-POST-LIST:END -->
 
 > [monkshark.dev](https://monkshark.github.io) - 기술 선택의 이유, 삽질한 과정, 구조를 바꾼 배경 등을 기록하는 개발 일지 블로그
 
